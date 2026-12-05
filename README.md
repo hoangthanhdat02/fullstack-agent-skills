@@ -8,7 +8,7 @@ Tương thích hoàn toàn với **Claude Code**, **Cursor**, **Antigravity**, *
 
 ## Tại sao có repo này?
 
-Thay vì cài hàng trăm skill rời rạc, trùng lặp hoặc nặng về domain không dùng tới (gây phình context và xung đột trigger), bộ skill này được tổng hợp có chọn lọc từ các repository hàng đầu cộng đồng (`thanhdat2508/agent-skills`, `obra/superpowers`, `addyosmani/agent-skills`, `mattpocock/skills`, `vercel-labs/agent-skills`, `pbakaus/impeccable`, `supabase/agent-skills`, `Jeffallan/claude-skills`, `DietrichGebert/ponytail`) và viết lại thành **13 skill cốt lõi — không chồng chéo — bao phủ trọn vòng đời Full-Stack**.
+Thay vì cài hàng trăm skill rời rạc, trùng lặp hoặc nặng về domain không dùng tới (gây phình context và xung đột trigger), bộ skill này được tổng hợp có chọn lọc từ các repository hàng đầu cộng đồng (`thanhdat2508/agent-skills`, `obra/superpowers`, `addyosmani/agent-skills`, `mattpocock/skills`, `vercel-labs/agent-skills`, `pbakaus/impeccable`, `supabase/agent-skills`, `Jeffallan/claude-skills`, `DietrichGebert/ponytail`) và viết lại thành **14 skill cốt lõi — không chồng chéo — bao phủ trọn vòng đời Full-Stack**.
 
 Xem phân tích so sánh chi tiết tại [`RESEARCH.md`](./RESEARCH.md).
 
@@ -19,7 +19,7 @@ Xem phân tích so sánh chi tiết tại [`RESEARCH.md`](./RESEARCH.md).
 
 ---
 
-## Danh mục 13 Skills
+## Danh mục 14 Skills
 
 ### 1. Engineering Workflow & Discipline (Quy trình & Kỷ luật kỹ thuật)
 | Skill | Mục đích | Tài liệu tham khảo |
@@ -27,6 +27,7 @@ Xem phân tích so sánh chi tiết tại [`RESEARCH.md`](./RESEARCH.md).
 | [`spec-and-plan`](./skills/spec-and-plan/SKILL.md) | Hỏi ngược làm rõ yêu cầu, viết spec ngắn gọn và chia nhỏ kế hoạch triển khai trước khi code | [`spec-template.md`](./skills/spec-and-plan/references/spec-template.md) |
 | [`systematic-debugging`](./skills/systematic-debugging/SKILL.md) | Debug 4 bước tìm nguyên nhân gốc (root cause), cấm đoán mò, bắt buộc viết regression test | — |
 | [`tdd-and-testing`](./skills/tdd-and-testing/SKILL.md) | TDD (Red-Green-Refactor) & Testing Trophy (Unit, API Integration, Testing Library, Playwright E2E) | [`testing-patterns.md`](./skills/tdd-and-testing/references/testing-patterns.md) |
+| [`post-task-verification`](./skills/post-task-verification/SKILL.md) | Cổng nghiệm thu sau khi AI code xong: kiểm chứng tĩnh, smoke test BE API/DB & test FE trên trình duyệt thật | [`verification-checklist.md`](./skills/post-task-verification/references/verification-checklist.md) |
 | [`code-review-and-refactor`](./skills/code-review-and-refactor/SKILL.md) | Review PR theo cấp độ Staff Engineer (Blocker/Major/Nit), chống over-engineering (YAGNI) | — |
 | [`session-handoff`](./skills/session-handoff/SKILL.md) | Đóng gói trạng thái công việc, quyết định kiến trúc và bước tiếp theo khi đổi session | — |
 
